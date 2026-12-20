@@ -5,9 +5,11 @@
 </div>
 
 ## 📚 𝚂𝚘𝚋𝚛𝚎 𝙼𝚒𝚖
-🎓 Estudante do **Curso Técnico de Desenvolvimento de Sistemas** na Escola Profissionalizante Sebastião Vasconcelos  
-🌱 Sempre buscando aprender novas tecnologias e melhorar minhas habilidades  
-💡 Interesses: Desenvolvimento Web, Banco de Dados e Sistemas
+🎓 Técnico em Desenvolvimento de Sistemas, formado pela Escola Profissionalizante Sebastião Vasconcelos.
+
+🌱 Sempre buscando aprender novas tecnologias e aprimorar minhas habilidades.
+
+💡 Interesses: Desenvolvimento Web, Banco de Dados, Inteligência Artificial e Desenvolvimento de Software.
 
 ## 🛠️ 𝚃𝚎𝚌𝚗𝚘𝚕𝚘𝚐𝚒𝚊𝚜 𝚚𝚞𝚎 𝚞𝚜𝚘
 
